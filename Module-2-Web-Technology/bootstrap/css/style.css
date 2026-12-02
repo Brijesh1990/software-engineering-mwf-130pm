@@ -1,0 +1,34 @@
+body 
+{
+margin: 0;
+padding: 0;
+overflow-x: hidden;
+background-color: aliceblue;    
+}
+.navbar
+{
+width: 100%;
+height: auto;
+}
+.navbar-links
+{
+margin-left: 20%;    
+}
+.navbar-links li 
+{
+display: inline-block;    
+padding: 5px 20px;
+}
+.navbar-links a 
+{
+color: white;
+font-size: 18px;
+list-style-type: none;
+text-decoration: none;
+text-transform: capitalize;    
+}
+
+.dropdown:hover .dropdown-menu 
+{
+display: block !important;    
+}
