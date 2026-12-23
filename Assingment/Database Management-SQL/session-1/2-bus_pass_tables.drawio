@@ -1,0 +1,49 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="A2PQUX8RAPmdZ--m3G-P">
+    <mxGraphModel dx="654" dy="503" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="28fj4NREXbT72MN1Apw3-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="&lt;strong&gt;City Bus Pass Management System&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="50" width="540" x="80" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="28fj4NREXbT72MN1Apw3-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;align=left;" value="&lt;ul&gt;&lt;li&gt;&lt;p&gt;PK: student_id&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;student_name&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;email&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;mobile_no&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="180" width="500" x="100" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="28fj4NREXbT72MN1Apw3-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="&lt;h3&gt;&lt;b&gt;student&lt;/b&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="100" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="28fj4NREXbT72MN1Apw3-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="1:Many" vertex="1">
+          <mxGeometry height="30" width="60" x="300" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="28fj4NREXbT72MN1Apw3-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;libavoidRouting=1;libavoidLanes=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <mxPoint x="310" y="290" as="sourcePoint" />
+            <mxPoint x="360" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="28fj4NREXbT72MN1Apw3-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;align=left;" value="&amp;nbsp; &amp;nbsp;&lt;ul&gt;&lt;li&gt;&lt;p&gt;PK: pass_id&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;FK: student_id&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;issue_date&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;expiry_date&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&amp;nbsp;&amp;nbsp; &amp;nbsp;&amp;nbsp;" vertex="1">
+          <mxGeometry height="180" width="510" x="100" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="28fj4NREXbT72MN1Apw3-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="&lt;h3&gt;&lt;b&gt;Bus Pass&lt;/b&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="113" y="357" as="geometry" />
+        </mxCell>
+        <mxCell id="28fj4NREXbT72MN1Apw3-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="1:Many" vertex="1">
+          <mxGeometry height="30" width="60" x="300" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="28fj4NREXbT72MN1Apw3-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;libavoidRouting=1;libavoidLanes=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <mxPoint x="310" y="530" as="sourcePoint" />
+            <mxPoint x="360" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="28fj4NREXbT72MN1Apw3-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;align=left;" value="&amp;nbsp; &amp;nbsp;&lt;ul&gt;&lt;li&gt;&lt;p&gt;PK: payment_id&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;FK: pass_id&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;amount&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;payment_date&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&amp;nbsp;&amp;nbsp; &amp;nbsp;&amp;nbsp;" vertex="1">
+          <mxGeometry height="180" width="510" x="100" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="28fj4NREXbT72MN1Apw3-13" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="&lt;b&gt;Payment&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="80" x="130" y="590" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
