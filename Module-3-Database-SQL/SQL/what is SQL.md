@@ -377,5 +377,81 @@ or
 select * from tbl_country where cid limit 1,3;
 ```
 
+**select data from columns Name**
+
+```
+select uid,firstname,lastname,email from tbl_users;
+or
+select uid,firstname,lastname,email from tbl_users where uid=1;
+or
+select uid,firstname,lastname,email from tbl_users where uid in(1,3,4);
+or
+select uid,firstname,lastname,email from tbl_users where uid between 1 and 2;
+or
+select uid,firstname,lastname,email from tbl_users where uid limit 0,2;
+
+```
+**select data in order by ascending and descending order**
+
+1. order by is used to filter data in ascending and descending order
+2. order by is used to filter data in ascending and descending order using column name
+3. order by is used to filter data in ascending and descending order using column name and limit of data
+4. order by is used to filter data in ascending and descending order using column name and limit of data and where clause
+
+```
+select * from tbl_country ORDER by countryname asc;
+or
+select * from tbl_country ORDER by countryname;
+or
+select * from tbl_country ORDER by countryname desc;
+or
+select * from tbl_country ORDER by cid desc;
+or
+select * from tbl_country ORDER by cid asc;
+
+```
+
+**search data using where clause**
+
+1. where clause is used to filter data using column name and value
+2. where clause is used to filter data using column name and value and limit of data
+3. where clause is used to filter data using column name and value and limit of data and order by ascending and descending order
+
+```
+select * from tbl_country where countryname='india';
+or
+select * from tbl_country where countryname='india' limit 0,2;
+or
+select * from tbl_country where countryname='india' order by cid desc;
+or
+select * from tbl_country where countryname='india' order by cid asc limit 0,2;
+or
+select * from tbl_users where country='india' order by uid asc limit 0,2;
+```
+
+**search data using like clause**
+
+1. like clause is used to filter data using column name and value
+2. like clause is used to filter data using column name and value and limit of data
+3. like clause is used to filter data using column name and value and limit of data and order by ascending and descending order
+4. like clause is used to filter data using column name and value and limit of data and order by ascending and descending order and where clause
+5. like clause is used to filter data using wildcard characters % and _
+
+**wild card characters**
+
+1. % : percent sign is used to filter data using column name and value and limit of data and order by ascending and descending order and where clause and like clause
+2. _ : underscore sign is used to filter data using column name and value and limit of data and order by ascending and descending order and where clause and like clause
+3. % % : double percent sign is used to filter data using column name and value and limit of data and order by ascending and descending order and where clause and like clause
+4. __ : double underscore sign is used to filter data using column name and value and limit of data and order by ascending and descending order and where clause and like clause
+
+```
+select * from tbl_users where firstname like 'b%';
+or
+select * from tbl_users where firstname like 's%';
+or
+select * from tbl_users where firstname like '%a%';
+or
+select * from tbl_users where firstname like '__a%';
+```
 
 - TCL (transactional control  language)
