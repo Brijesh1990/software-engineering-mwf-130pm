@@ -236,6 +236,146 @@ drop table tbl_products
 
 ```
 
-- DML (data manipulation  language)
-- DQL (data query language)
+# DML (data manipulation  language)
+
+1. DML used to stored data 
+2. DML is used to add or insert single of Multiple data 
+3. DML is used to delete a data 
+4. DML is used to Update Data 
+
+
+## DML query are ...
+
+1. insert 
+2. delete 
+3. update 
+
+## insert data i tables 
+
+1. insert single data 
+
+```
+insert into tbl_country(countryname,added_date) values('India','2026-12-30')
+```
+
+2. insert multiple data 
+
+```
+insert into tbl_country(countryname,added_date) values('USA','2026-12-30'),('UK','2026-12-30'),('china','2026-12-30'),('srilanka','2026-12-30')
+
+or
+
+insert into tbl_country values(null,'Australia','2026-12-30'),(null,'Zimbambwe','2026-12-30'),(null,'Japan','2026-12-30'),(null,'Austria','2026-12-30')
+
+or
+
+insert into tbl_users values(null,'swara','patel','swara007@gmail.com','swara001','female','150 feet ring road rajkot','india')
+
+or
+
+insert into tbl_users values(null,'gopal','patel','gopal007@gmail.com','gopal001','male','150 feet ring road rajkot','india'),(null,'jayesh','patel','jayesh007@gmail.com','jayesh001','male','150 feet ring road rajkot','india')
+
+```
+
+
+# delete data 
+
+1. delete a all data from tables
+2. delete particular one data from table
+3. delete a range of alternate  data from table 
+4. delete are delete limit of data 
+5. delete are used to delete data using between
+6. after delete we rollback data 
+
+
+## query are **
+
+**delete all data from table**
+```
+delete from tbl_reviews
+```
+**delete particular one  data from table**
+```
+delete from tbl_country where cid in(2,4,5)
+or
+delete from tbl_country where countryname in('india','Austria')
+
+```
+
+**delete are delete limit of data**
+
+```
+delete from tbl_country order by cid ASC limit 3;
+or
+delete from tbl_country order by cid DESC limit 2;
+```
+**delete range of alternate data from table**
+
+```
+delete from tbl_country where cid=7;
+or
+delete from tbl_country where countryname='japan';
+```
+**delete between range of  data from table**
+```
+delete from tbl_country where cid between 2 and 50;
+
+```
+
+# update data from tables 
+
+1. update data from tables 
+
+```
+update tbl_users set firstname='sweta',email='sweta007@gmail.com',password='sweta008',gender='female',address='near pepsi showroom california',country='india' where uid=1;
+```
+
+# DQL (data query language)
+
+**DQL query are**
+
+```
+select
+```
+
+1. DQL stands for data query language
+2. DQL is used to select all data 
+3. DQL is used to select particular one data 
+4. DQL is used to select particular alternate of data 
+5. DQL is used to select limit of data 
+6. DQL select ascending and descending order of data
+7. DQL is used to select range of data using between
+
+
+**examples of DQL**
+
+**select all data of tables**
+```
+select * from tbl_users;
+```
+**select particular one  data of tables**
+```
+select * from tbl_users where uid=1;
+```
+**select alternate data**
+```
+select * from tbl_users where uid in(1,3);
+```
+
+**select limit of data**
+
+**note**
+1. limit 0,2 return total 2 data but start from id 1
+2. limit 0,2 here last 2 is total number of rows selected 
+
+
+```
+select * from tbl_users where uid limit 0,2;
+or
+select * from tbl_country where cid limit 2,3;
+or
+select * from tbl_country where cid limit 1,3;
+```
+
+
 - TCL (transactional control  language)
